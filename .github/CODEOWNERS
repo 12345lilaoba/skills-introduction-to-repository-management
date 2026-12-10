@@ -1,0 +1,4 @@
+# Core functionality - changes here should be rare!
+/src/app.py @12345lilaoba
+/src/backend/database.py @12345lilaoba
+/src/activities.json @12345lilaoba
